@@ -13,11 +13,12 @@ Welcome to the data-wrangler wiki!
 * convert data file to alternate format using pre-existing conversion schema
 * merge two input files (user specifies key/foreign key)
 
+
 ### File level
 * just view Head rows (10 rows?) - default for huge files
 * just view Tail rows (10 rows?)
 * re-sample at alternate frequency (only columns that have been annotated with type/units)
-* export using pre-existing output schema
+* export using pre-existing output schema (essential cols for that schema must have been specified)
 * delete incomplete/invalid rows
 * interpolate incomplete/invalid cells (for annotated columns)
 * specify delimiter(s)
@@ -26,6 +27,8 @@ Welcome to the data-wrangler wiki!
 * filter for message type
 * provided persistent document annotations for file type (Source, link to format reference)
 * provide version tracking for all file modifications (with comments)
+* register input schema for re-use in application
+* export input schema for exchange
 
 ### Column level
 * specify data type & units
