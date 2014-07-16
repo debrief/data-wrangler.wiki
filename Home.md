@@ -1,6 +1,35 @@
 Welcome to the data-wrangler wiki!
 
-Here's a [mockup](https://moqups.com/ian@planetmayo.com/rcwvRrSe) containing the current (July 2014) thoughts.
-
-Here is a link to high level thoughts regarding the app:
+## External docs
+* Here's a [mockup](https://moqups.com/ian@planetmayo.com/rcwvRrSe) containing the current (July 2014) thoughts.
+* Here is a link to some high level thoughts regarding the app:
 [high level thoughts](http://i.imgur.com/U5Y3Qs8.png)
+
+## Operations
+
+### Application level
+* open data file for wrangling
+* open data file for wrangling using pre-existing input schema
+* convert data file to alternate format using pre-existing conversion schema
+
+### File level
+* just view Head rows (10 rows?) - default for huge files
+* just view Tail rows (10 rows?)
+* re-sample at alternate frequency (only columns that have been annotated with type/units)
+* export using pre-existing output schema
+* delete incomplete/invalid rows
+* interpolate incomplete/invalid cells (for annotated columns)
+
+### Column level
+* specify data type & units
+* add calculated column based on selected one(s)
+* view statistical overview
+* view xy-plot (time-series if time column annotated)
+* remove outliers (configurable)
+
+### Row level
+* delete row
+* insert new row (duplicating previous one)
+
+### Cell level
+* replace value with interpolated one
