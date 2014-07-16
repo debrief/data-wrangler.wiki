@@ -11,6 +11,7 @@ Welcome to the data-wrangler wiki!
 * open data file for wrangling
 * open data file for wrangling using pre-existing input schema
 * convert data file to alternate format using pre-existing conversion schema
+* merge two input files (user specifies key/foreign key)
 
 ### File level
 * just view Head rows (10 rows?) - default for huge files
@@ -19,6 +20,12 @@ Welcome to the data-wrangler wiki!
 * export using pre-existing output schema
 * delete incomplete/invalid rows
 * interpolate incomplete/invalid cells (for annotated columns)
+* specify delimiter(s)
+* specify fixed widths
+* specify message type column (after doing this, there's a set of column definitions for each message type)
+* filter for message type
+* provided persistent document annotations for file type (Source, link to format reference)
+* provide version tracking for all file modifications (with comments)
 
 ### Column level
 * specify data type & units
@@ -26,6 +33,9 @@ Welcome to the data-wrangler wiki!
 * view statistical overview
 * view xy-plot (time-series if time column annotated)
 * remove outliers (configurable)
+* delete column
+* hide (ignore) column
+* provided persistent column annotations
 
 ### Row level
 * delete row
