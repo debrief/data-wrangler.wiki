@@ -38,6 +38,7 @@ Welcome to the data-wrangler wiki!
 * view xy-plot (if quantitative, plot against time if time column annotated)
 * view value listing (if qualitative. Only first few values if there are lots of them)
 * remove outliers (if quantitative, configurable)
+* mark as identity column (used for grouping data for export, e.g. TgtId)
 * delete column
 * hide (ignore) column
 * provided persistent column annotations
