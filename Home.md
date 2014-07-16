@@ -33,9 +33,11 @@ Welcome to the data-wrangler wiki!
 ### Column level
 * specify data type & units
 * add calculated column based on selected one(s)
-* view statistical overview
-* view xy-plot (time-series if time column annotated)
-* remove outliers (configurable)
+* apply time offset (for time data type)
+* view statistical overview (5 number summary for quantitative, *other* for qualitative)
+* view xy-plot (if quantitative, plot against time if time column annotated)
+* view value listing (if qualitative. Only first few values if there are lots of them)
+* remove outliers (if quantitative, configurable)
 * delete column
 * hide (ignore) column
 * provided persistent column annotations
