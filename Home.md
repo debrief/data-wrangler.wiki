@@ -12,6 +12,7 @@ Welcome to the data-wrangler wiki!
 * open data file for wrangling using pre-existing input schema
 * convert data file to alternate format using pre-existing conversion schema
 * merge two input files (user specifies key/foreign key)
+* load file from cloud-storage (columns will be auto-assigned)
 
 
 ### File level
@@ -29,6 +30,7 @@ Welcome to the data-wrangler wiki!
 * provide version tracking for all file modifications (with comments)
 * register input schema for re-use in application
 * export input schema for exchange
+* push file to cloud storage
 
 ### Column level
 * specify data type & units
