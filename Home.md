@@ -1,5 +1,7 @@
 Welcome to the data-wrangler wiki!
 
+![mockup](https://camo.githubusercontent.com/707f80a7074ec4b54fef74989e69ae62c7a75596/687474703a2f2f692e696d6775722e636f6d2f385168763944352e706e67)
+
 ## External docs
 * Here's a [mockup](https://moqups.com/ian@planetmayo.com/rcwvRrSe) containing the current (July 2014) thoughts.
 * Here is a link to some high level thoughts regarding the app:
