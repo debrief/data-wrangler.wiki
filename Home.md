@@ -36,7 +36,7 @@ Welcome to the data-wrangler wiki!
 
 ### Column level
 * specify data type & units
-* add calculated column based on selected one(s)
+* add calculated column based on selected one(s) [see below for calculation examples]
 * apply time offset (for time data type)
 * view statistical overview (5 number summary for quantitative, *other* for qualitative)
 * view xy-plot (if quantitative, plot against time if time column annotated)
@@ -53,3 +53,12 @@ Welcome to the data-wrangler wiki!
 
 ### Cell level
 * replace value with interpolated one
+
+## Calculations/Operations
+
+* inverse
+* add time offset
+* multiply by value
+* add value
+* smooth (range of smoothing types)
+* apply script [Eclipse EASE project](https://projects.eclipse.org/proposals/eclipse-advanced-scripting-environment-ease) offers range of scripting languages
