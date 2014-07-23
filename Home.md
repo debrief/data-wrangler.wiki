@@ -71,5 +71,13 @@ A series of operations will be available for column-related activities. These op
 * apply user-provided script [Eclipse EASE project](https://projects.eclipse.org/proposals/eclipse-advanced-scripting-environment-ease) offers range of scripting languages
 
 ## Version History
-Sample of version history:
+
+Eclipse includes a mature implementation of Version Control via the [Git](http://git-scm.com/) distributed version control system.
+
+This can be unwieldy to non-developers, but interactions with it will be hidden within the Data Wrangler. So, all the user will encounter is the ability to provide a comment explaining each data change, plus the ability to view the history of either the current folder, the current file, or the current column.
+
+Screenshot of version history:
 ![Version Snapshot](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-history-view-branchAndMerge.png)
+
+An advanced user can view the working folder, and determine which files contain outstanding changes:
+![outstanding changes](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-synchronize-overview-labels.png)
