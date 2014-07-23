@@ -29,10 +29,13 @@ Welcome to the data-wrangler wiki!
 * specify message type column (after doing this, there's a set of column definitions for each message type)
 * filter for message type
 * provided persistent document annotations for file type (Source, link to format reference)
-* provide version tracking for all file modifications (with comments)
 * register input schema for re-use in application
 * export input schema for exchange
 * push file to cloud storage
+* provide version tracking for all file modifications (with comments - see below)
+
+Sample of version history:
+![Version Snapshot](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-history-view-branchAndMerge.png)
 
 ### Column level
 * specify data type & units
