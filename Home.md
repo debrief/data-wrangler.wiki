@@ -32,7 +32,7 @@ Welcome to the data-wrangler wiki!
 * register input schema for re-use in application
 * export input schema for exchange
 * push file to cloud storage
-* provide version tracking for all file modifications (with comments - see [Version History](#VersionHistory)below)
+* provide version tracking for all file modifications (with comments - see [Version History](#version-history) below)
 
 
 
