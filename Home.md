@@ -74,10 +74,10 @@ A series of operations will be available for column-related activities. These op
 
 Eclipse includes a mature implementation of Version Control via the [Git](http://git-scm.com/) distributed version control system.
 
-This can be unwieldy to non-developers, but interactions with it will be hidden within the Data Wrangler. So, all the user will encounter is the ability to provide a comment explaining each data change, plus the ability to view the history of either the current folder, the current file, or the current column.
+This can be unwieldy to non-developers, but interactions with it will be hidden within the Data Wrangler. So, all the user will encounter is:
+* the ability to provide a comment explaining each file/data change
+* the ability to view the history of either the current folder, the current file, or the current column in the current file
+
 
 Screenshot of version history:
 ![Version Snapshot](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-history-view-branchAndMerge.png)
-
-An advanced user can view the working folder, and determine which files contain outstanding changes:
-![outstanding changes](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-synchronize-overview-labels.png)
