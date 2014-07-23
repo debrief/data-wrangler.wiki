@@ -56,9 +56,14 @@ Welcome to the data-wrangler wiki!
 
 ## Calculations/Operations
 
+A series of operations will be available for column-related activities. These operations will typically produce one new column based on one existing column, but scripting (or custom UI) will allow for 1-* input columns to generate 1-* output columns
+
 * inverse
+* parse date/time text
+* parse latitude/longitude text
 * add time offset
+* units conversions (time, distance, area, velocity, acceleration)
 * multiply by value
 * add value
 * smooth (range of smoothing types)
-* apply script [Eclipse EASE project](https://projects.eclipse.org/proposals/eclipse-advanced-scripting-environment-ease) offers range of scripting languages
+* apply user-provided script [Eclipse EASE project](https://projects.eclipse.org/proposals/eclipse-advanced-scripting-environment-ease) offers range of scripting languages
