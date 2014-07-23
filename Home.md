@@ -32,10 +32,9 @@ Welcome to the data-wrangler wiki!
 * register input schema for re-use in application
 * export input schema for exchange
 * push file to cloud storage
-* provide version tracking for all file modifications (with comments - see below)
+* provide version tracking for all file modifications (with comments - see [Version History](#VersionHistory)below)
 
-Sample of version history:
-![Version Snapshot](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-history-view-branchAndMerge.png)
+
 
 ### Column level
 * specify data type & units
@@ -70,3 +69,7 @@ A series of operations will be available for column-related activities. These op
 * add value
 * smooth (range of smoothing types)
 * apply user-provided script [Eclipse EASE project](https://projects.eclipse.org/proposals/eclipse-advanced-scripting-environment-ease) offers range of scripting languages
+
+## Version History
+Sample of version history:
+![Version Snapshot](http://help.eclipse.org/juno/topic/org.eclipse.egit.doc/help/EGit/User_Guide/images/Egit-0.9-history-view-branchAndMerge.png)
