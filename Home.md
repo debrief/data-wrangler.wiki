@@ -45,7 +45,7 @@ Welcome to the data-wrangler wiki!
 * view value listing (if qualitative. Only first few values if there are lots of them)
 * remove outliers (if quantitative, configurable)
 * mark as identity column (used for grouping data for export, e.g. TgtId)
-* mark as grouping column (used to group rows by column)
+* mark as category value (used to allow group rows by category)
 * delete column
 * hide (ignore) column
 * provided persistent column annotations
