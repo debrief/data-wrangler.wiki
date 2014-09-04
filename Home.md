@@ -71,6 +71,11 @@ A series of operations will be available for column-related activities. These op
 * smooth (range of smoothing types)
 * apply user-provided script [Eclipse EASE project](https://projects.eclipse.org/proposals/eclipse-advanced-scripting-environment-ease) offers range of scripting languages
 
+## Applicable technologies
+
+* Eclipse's [Nebula NatTable widget](http://www.eclipse.org/nattable/) will provide valuable UI foundation
+* Eclipse's [Native Git](http://www.eclipse.org/egit/) support will support backbone data storage and versioning.
+
 ## Version History
 
 Eclipse includes a mature implementation of Version Control via the [Git](http://git-scm.com/) distributed version control system.
