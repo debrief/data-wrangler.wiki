@@ -75,6 +75,7 @@ A series of operations will be available for column-related activities. These op
 
 * Eclipse's [Nebula NatTable widget](http://www.eclipse.org/nattable/) will provide valuable UI foundation
 * Eclipse's [Native Git](http://www.eclipse.org/egit/) support will support backbone data storage and versioning.
+* Eclipse's [EASE - Eclipse Advanced Scripting](https://www.eclipse.org/ease/) can provide great versatility to scripting-aware users, providing additional data conversions & operations.
 
 ## Version History
 
