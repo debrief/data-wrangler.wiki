@@ -40,7 +40,7 @@ Welcome to the data-wrangler wiki!
 * specify data type & units
 * add calculated column based on selected one(s) [see below for calculation examples]
 * apply time offset (for time data type)
-* view statistical overview (5 number summary for quantitative, *other* for qualitative)
+* view statistical overview (5 number summary for quantitative, *other* for qualitative - think Descriptive Statistics & See Apache Commons)
 * view xy-plot (if quantitative, plot against time if time column annotated)
 * view value listing (if qualitative. Only first few values if there are lots of them)
 * remove outliers (if quantitative, configurable)
